@@ -1,0 +1,89 @@
+{
+  "allvideos": [
+    {
+      "id": "3ff8",
+      "caption": "Lokha",
+      "imageUrl": "https://cdn.district.in/movies-assets/images/cinema/Lokah-Chapter-21-a45f98f0-81a9-11f0-ba5d-3b388dd4bf6b.jpg",
+      "youtubeUrl": "http://www.youtube.com/embed/VoYbbkImyRs"
+    },
+    {
+      "id": "ba98",
+      "caption": "F1",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/3/38/F1_%282025_film%29.png",
+      "youtubeUrl": "http://www.youtube.com/embed/69ffwl-8pCU"
+    },
+    {
+      "id": "4024",
+      "caption": "Vazha",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/f/ff/Vaazha_Movie_Poster.jpg/250px-Vaazha_Movie_Poster.jpg",
+      "youtubeUrl": "http://www.youtube.com/embed/EdsxhVLDLb4"
+    },
+    {
+      "id": "4db4",
+      "caption": "Joseph",
+      "imageUrl": "https://dipsicdude.com/wp-content/uploads/2020/07/joseph-film-1-1.jpg",
+      "youtubeUrl": "http://www.youtube.com/embed/_TZ2SECFkKU"
+    }
+  ],
+  "category": [
+    {
+      "id": "3fd5",
+      "name": "Action",
+      "videos": []
+    },
+    {
+      "id": "3289",
+      "name": "Romantic",
+      "videos": []
+    },
+    {
+      "name": "Comedy",
+      "videos": [],
+      "id": "T7CQCAg"
+    }
+  ],
+  "history": [
+    {
+      "id": "ac04",
+      "caption": "K.G.F: Chapter 2",
+      "youtubeUrl": "http://www.youtube.com/embed/fQOjh-mmNKo",
+      "dataTime": "9/1/2025, 11:55:24 PM"
+    },
+    {
+      "id": "6830",
+      "caption": "Vazha",
+      "youtubeUrl": "http://www.youtube.com/embed/EdsxhVLDLb4",
+      "dataTime": "9/2/2025, 12:14:44 AM"
+    },
+    {
+      "caption": "Joseph",
+      "youtubeUrl": "http://www.youtube.com/embed/_TZ2SECFkKU",
+      "dataTime": "9/2/2025, 11:50:40 PM",
+      "id": "6rQ1oUc"
+    },
+    {
+      "caption": "Vazha",
+      "youtubeUrl": "http://www.youtube.com/embed/EdsxhVLDLb4",
+      "dataTime": "9/3/2025, 12:11:33 AM",
+      "id": "PP82DdH"
+    },
+    {
+      "caption": "Joseph",
+      "youtubeUrl": "http://www.youtube.com/embed/_TZ2SECFkKU",
+      "dataTime": "9/3/2025, 12:12:10 AM",
+      "id": "qE4vZK_"
+    },
+    {
+      "caption": "Joseph",
+      "youtubeUrl": "http://www.youtube.com/embed/_TZ2SECFkKU",
+      "dataTime": "9/3/2025, 12:15:50 AM",
+      "id": "VQTcw6g"
+    },
+    {
+      "caption": "Vazha",
+      "youtubeUrl": "http://www.youtube.com/embed/EdsxhVLDLb4",
+      "dataTime": "9/3/2025, 12:16:20 AM",
+      "id": "SAYUz3u"
+    }
+  ]
+}
